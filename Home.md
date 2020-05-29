@@ -13,4 +13,16 @@ Podjeli compresses and encodes your file into one or more URLs that can later be
 
 ## Why?
 
-Mainly because I like to use technology in ways that it was never intended to be used. 
+I'm a hacker. I get joy out of using technology in ways that it was never intended to be used.
+
+## Possible Uses
+
+### Social Media Users
+
+Social media sites that support markdown can now be used to host arbitrary files. In some cases for small files this may be more convenient than using a typical file sharing service. 
+
+Secondarily, Podjeli can be used to elude automated censorship attempts as you can create a text file with the content you want to discuss and the censorship parser will only see a URL or two.
+
+### Infosec Red Teams
+
+It is possible for Podjeli to elude a number of access controls related to files.  
