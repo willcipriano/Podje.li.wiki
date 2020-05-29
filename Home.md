@@ -15,14 +15,12 @@ Podjeli compresses and encodes your file into one or more URLs that can later be
 
 I'm a hacker. I get joy out of using technology in ways that it was never intended to be used.
 
-## Possible Users
+## Possible Use Cases
 
 ### Social Media Users
+Social media sites that support markdown can now be used to easily host arbitrary files. In some cases for small files this may be more convenient than using a typical file sharing service. 
 
-Social media sites that support markdown can now be used to host arbitrary files. In some cases for small files this may be more convenient than using a typical file sharing service. 
-
-Secondarily, Podjeli can be used to elude automated censorship attempts as you can create a text file with the content you want to discuss and the censorship parser will only see a URL or two.
+Secondarily, Podjeli can be used to elude automated censorship attempts as you can create a text file with the content you want to discuss and the censorship parser will only see a URL or two. 
 
 ### Infosec Red Teams
-
-It is possible for Podjeli to elude a number of access controls related to files.  
+It is possible for Podjeli to elude a number of access controls related to files. For example no antivirus software checks for files encoded within URLs. A simple CSV file could contain the payload required to compromise the target.
