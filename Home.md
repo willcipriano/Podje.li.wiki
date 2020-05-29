@@ -15,7 +15,7 @@ Podjeli compresses and encodes your file into one or more URLs that can later be
 
 I'm a hacker. I get joy out of using technology in ways that it was never intended to be used.
 
-## Possible Uses
+## Possible Users
 
 ### Social Media Users
 
