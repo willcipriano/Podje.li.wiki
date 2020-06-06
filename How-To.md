@@ -8,14 +8,14 @@
 
 **Use the file select menu on the main page to identify the file you want to share.**
 
+
 ![Press share to share the image](https://podje.li/example-images/how-to/share.png)
 
 **Then press the share button to start the process.**
 
 ## Step 2: Select a sharing strategy
 
-![Save or Display URLs](https://podje.li/example-images/how-to/select.png)
-
+![Save or Display URLs](https://podje.li/example-images/how-to/select-method.png)
 
 
 
