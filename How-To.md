@@ -1,4 +1,4 @@
-# Upload A File
+# Share A File
 
 ## Step 1: Select the file you want to share
 
