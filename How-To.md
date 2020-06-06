@@ -15,7 +15,7 @@
 
 ## Step 2: Select a sharing strategy
 
-![Save or Display URLs](https://podje.li/example-images/how-to/select-method.png)
+![Save or Display URLs](https://podje.li/example-images/how-to/share-select-method.png)
 
 
 
