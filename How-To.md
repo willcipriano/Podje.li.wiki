@@ -23,8 +23,3 @@
 
 
 ***
-
-
-## Tips
-
-Podje.li works best for small files, under a hundred kilobytes. It also works well with text files. Larger files can be shared up to five megabytes (this is a limitation of the web storage API)
