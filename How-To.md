@@ -11,10 +11,16 @@
 
 **Then press the share button to start the process.**
 
+
+***
+
+
 ## Step 2: Select a sharing strategy
 
 ![Save or Display URLs](https://podje.li/example-images/how-to/share-select-method.png)
 
+
+***
 
 
 ## Tips
