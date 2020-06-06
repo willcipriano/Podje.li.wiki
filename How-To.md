@@ -1,5 +1,3 @@
-# How to use Podje.li
-
 ## Step 1: Select the file you want to share
 
 `Podje.li works best for small files, under a hundred kilobytes. It may also work well with text files slightly larger than that. Larger files can be shared up to five megabytes (this is a limitation of the web storage API), but that would be very inconvenient.`
