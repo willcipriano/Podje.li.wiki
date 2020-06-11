@@ -21,5 +21,21 @@
 
 ![Save or Display URLs](https://podje.li/example-images/how-to/share-select-method.png)
 
+**You have two options at this stage, you can display the URLs you have created and copy them one by one to where you would like to save them or you can export them to a common file format for the same purpose.**
 
 ***
+
+## Step 3(A): Exporting URLs as a file
+
+![Select how you would like your URLs](https://podje.li/example-images/how-to/export.png)
+
+**When exporting as a file, you can select what filetype you prefer, how they should be delivered and if you would like the results to be compressed to a zip file**
+
+***
+
+## Step 3(B): Viewing URLs
+
+![Select how you would like your URLs](https://podje.li/example-images/how-to/view.jpg)
+
+**In order to view URLs, select the display option and you will see the dialog above.**
+
